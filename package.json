@@ -224,6 +224,9 @@
       }
     }
   ],
+  "bin": {
+    "arrange-package-json": "./bin.cjs"
+  },
   "types": "edition-types/index.d.ts",
   "type": "module",
   "main": "index.cjs",
@@ -244,7 +247,8 @@
   "module": "edition-browsers/index.js",
   "dependencies": {
     "arrangekeys": "^6.7.0",
-    "editions": "^6.21.0"
+    "editions": "^6.21.0",
+    "@bevry/jsonfile": "^1.3.0"
   },
   "devDependencies": {
     "@types/node": "^20.10.5",
