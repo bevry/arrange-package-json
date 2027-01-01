@@ -50,6 +50,22 @@ console.log(
 
 Known fields are arranged to their universally consistent order. Unknown fields are placed at the end with their order maintained.
 
+### Command line
+
+You can also arrange `package.json` files directly from the command line.
+
+```bash
+# Arrange ./package.json in place
+npx arrange-package-json
+
+# Arrange one or more specific files
+npx arrange-package-json package.json some/other/package.json
+```
+
+The CLI reads each file with [`@bevry/jsonfile`](https://github.com/bevry/jsonfile),
+arranges its properties with `arrangePackageData`, and writes the result back
+in place.
+
 If you are interested in this package, you will be interested in:
 
 -   [Projectz](https://github.com/bevry/projectz)
